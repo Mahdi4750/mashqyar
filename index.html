@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>مشق‌یار هوشمند</title>
+<style>
+body {
+  background:#0b0b0d;
+  color:white;
+  font-family:Tahoma;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#ed2638;margin-top:45px}
+.box {
+  background:#191919;
+  padding:20px;
+  border-radius:18px;
+  margin-top:25px;
+}
+textarea {
+  width:95%;
+  height:130px;
+  background:#111;
+  color:white;
+  border:1px solid red;
+  border-radius:10px;
+  padding:10px;
+}
+button {
+  background:#ed2638;
+  color:white;
+  border:0;
+  padding:13px 25px;
+  border-radius:10px;
+  margin:12px;
+}
+</style>
+</head>
+<body>
+<h1>🔴 مشق‌یار هوشمند ⚫</h1>
+<p>دستیار هوشمند تکالیف تو</p>
+
+<div class="box">
+<h3>📚 تکالیف درسی</h3>
+<textarea id="q" placeholder="سؤال درسی خود را بنویس..."></textarea>
+<br>
+<button onclick="prepare()">آماده‌سازی</button>
+<p id="result"></p>
+</div>
+
+<div class="box">
+<h3>💬 پاسخ به پیام معلم</h3>
+<textarea id="m" placeholder="پیام معلم را بنویس..."></textarea>
+<br>
+<button onclick="reply()">آماده‌کردن پاسخ</button>
+<p id="answer"></p>
+</div>
+
+<script>
+function prepare(){
+document.getElementById('result').innerText=
+"سؤال شما ثبت شد. برای حل و توضیح آن از دستیار هوشمند کمک بگیرید.";
+}
+function reply(){
+document.getElementById('answer').innerText=
+"پیش‌نویس پیام: "+document.getElementById('m').value+
+"\nلطفاً قبل از ارسال، متن را بررسی کنید.";
+}
+</script>
+</body>
+</html>
